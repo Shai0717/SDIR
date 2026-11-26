@@ -92,4 +92,4 @@ SDIR은 마인크래프트 서버 내에서 파일과 디렉토리(폴더)를 �
 * **들여쓰기(Tab) 치환:** 인게임 환경의 제약을 우회하기 위해 문자열 내에 **`<~>`** 를 입력하면 시스템이 이를 실제 탭(`\t`)으로 치환하여 저장합니다. (Skript 리로드 시 에러가 발생한다면, 기존 코드의 들여쓰기 횟수와 동일하게 `<~>`를 입력했는지 확인하십시오.)
 
 
-<iframe src="https://github.com/sponsors/Shai0717/card" title="Sponsor Shai0717" height="225" width="600" style="border: 0;"></iframe>
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/Shai0717?style=flat&logo=githubsponsors&color=ea4aaa)](https://github.com/sponsors/Shai0717)
